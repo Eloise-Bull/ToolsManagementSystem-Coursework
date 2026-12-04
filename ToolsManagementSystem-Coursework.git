@@ -4,7 +4,7 @@
   "metadata": {
     "colab": {
       "provenance": [],
-      "authorship_tag": "ABX9TyMu5cAQgB3DJdAWsWsUaX9X",
+      "authorship_tag": "ABX9TyPM1Tn3Lt63v2FYqav6uIqO",
       "include_colab_link": true
     },
     "kernelspec": {
@@ -19,7 +19,7 @@
         "version_major": 2,
         "version_minor": 0,
         "state": {
-          "f400631bdb874f1f9b74991037735ef2": {
+          "3978ce0bb6c541d8b025ab6644d31700": {
             "model_module": "@jupyter-widgets/controls",
             "model_name": "TextModel",
             "model_module_version": "1.5.0",
@@ -36,13 +36,13 @@
               "description": "Name:",
               "description_tooltip": null,
               "disabled": false,
-              "layout": "IPY_MODEL_fc1fa5863584476299b54bf8c8242aa9",
+              "layout": "IPY_MODEL_2576300a29be4e0ca2aa7ba3c9808e48",
               "placeholder": "Enter your name",
-              "style": "IPY_MODEL_012a5c0868f94aa1a1af44d69165203e",
+              "style": "IPY_MODEL_85cbead6a6044c419c25d84daecc81b9",
               "value": ""
             }
           },
-          "fc1fa5863584476299b54bf8c8242aa9": {
+          "2576300a29be4e0ca2aa7ba3c9808e48": {
             "model_module": "@jupyter-widgets/base",
             "model_name": "LayoutModel",
             "model_module_version": "1.2.0",
@@ -94,7 +94,7 @@
               "width": null
             }
           },
-          "012a5c0868f94aa1a1af44d69165203e": {
+          "85cbead6a6044c419c25d84daecc81b9": {
             "model_module": "@jupyter-widgets/controls",
             "model_name": "DescriptionStyleModel",
             "model_module_version": "1.5.0",
@@ -109,7 +109,7 @@
               "description_width": ""
             }
           },
-          "5dd7bfad42c7474f86a78ff15cdda86c": {
+          "ee34469839e34798a38c172b8b742f1b": {
             "model_module": "@jupyter-widgets/controls",
             "model_name": "ButtonModel",
             "model_module_version": "1.5.0",
@@ -126,12 +126,12 @@
               "description": "Submit",
               "disabled": false,
               "icon": "",
-              "layout": "IPY_MODEL_6ea236dee80945abba3bc67eee690e2c",
-              "style": "IPY_MODEL_5689742a41304f36b5a4bff7ebf801fa",
+              "layout": "IPY_MODEL_a4be8eff5b354ebc92867feedcc5adfb",
+              "style": "IPY_MODEL_9dc4777f8948406d86e2487b184c1e56",
               "tooltip": ""
             }
           },
-          "6ea236dee80945abba3bc67eee690e2c": {
+          "a4be8eff5b354ebc92867feedcc5adfb": {
             "model_module": "@jupyter-widgets/base",
             "model_name": "LayoutModel",
             "model_module_version": "1.2.0",
@@ -183,7 +183,7 @@
               "width": null
             }
           },
-          "5689742a41304f36b5a4bff7ebf801fa": {
+          "9dc4777f8948406d86e2487b184c1e56": {
             "model_module": "@jupyter-widgets/controls",
             "model_name": "ButtonStyleModel",
             "model_module_version": "1.5.0",
@@ -197,6 +197,90 @@
               "_view_name": "StyleView",
               "button_color": null,
               "font_weight": ""
+            }
+          },
+          "a4d949e2e629489c9c60174923bd4b74": {
+            "model_module": "@jupyter-widgets/output",
+            "model_name": "OutputModel",
+            "model_module_version": "1.0.0",
+            "state": {
+              "_dom_classes": [],
+              "_model_module": "@jupyter-widgets/output",
+              "_model_module_version": "1.0.0",
+              "_model_name": "OutputModel",
+              "_view_count": null,
+              "_view_module": "@jupyter-widgets/output",
+              "_view_module_version": "1.0.0",
+              "_view_name": "OutputView",
+              "layout": "IPY_MODEL_f4b21c20b35e4393846de128d2d6b235",
+              "msg_id": "",
+              "outputs": [
+                {
+                  "output_type": "display_data",
+                  "data": {
+                    "text/plain": "     tool Avalibility\n0  hammer           0\n1     saw           4",
+                    "text/html": "\n  <div id=\"df-787967d7-b843-4926-9f61-2d9a637ba471\" class=\"colab-df-container\">\n    <div>\n<style scoped>\n    .dataframe tbody tr th:only-of-type {\n        vertical-align: middle;\n    }\n\n    .dataframe tbody tr th {\n        vertical-align: top;\n    }\n\n    .dataframe thead th {\n        text-align: right;\n    }\n</style>\n<table border=\"1\" class=\"dataframe\">\n  <thead>\n    <tr style=\"text-align: right;\">\n      <th></th>\n      <th>tool</th>\n      <th>Avalibility</th>\n    </tr>\n  </thead>\n  <tbody>\n    <tr>\n      <th>0</th>\n      <td>hammer</td>\n      <td>0</td>\n    </tr>\n    <tr>\n      <th>1</th>\n      <td>saw</td>\n      <td>4</td>\n    </tr>\n  </tbody>\n</table>\n</div>\n    <div class=\"colab-df-buttons\">\n\n  <div class=\"colab-df-container\">\n    <button class=\"colab-df-convert\" onclick=\"convertToInteractive('df-787967d7-b843-4926-9f61-2d9a637ba471')\"\n            title=\"Convert this dataframe to an interactive table.\"\n            style=\"display:none;\">\n\n  <svg xmlns=\"http://www.w3.org/2000/svg\" height=\"24px\" viewBox=\"0 -960 960 960\">\n    <path d=\"M120-120v-720h720v720H120Zm60-500h600v-160H180v160Zm220 220h160v-160H400v160Zm0 220h160v-160H400v160ZM180-400h160v-160H180v160Zm440 0h160v-160H620v160ZM180-180h160v-160H180v160Zm440 0h160v-160H620v160Z\"/>\n  </svg>\n    </button>\n\n  <style>\n    .colab-df-container {\n      display:flex;\n      gap: 12px;\n    }\n\n    .colab-df-convert {\n      background-color: #E8F0FE;\n      border: none;\n      border-radius: 50%;\n      cursor: pointer;\n      display: none;\n      fill: #1967D2;\n      height: 32px;\n      padding: 0 0 0 0;\n      width: 32px;\n    }\n\n    .colab-df-convert:hover {\n      background-color: #E2EBFA;\n      box-shadow: 0px 1px 2px rgba(60, 64, 67, 0.3), 0px 1px 3px 1px rgba(60, 64, 67, 0.15);\n      fill: #174EA6;\n    }\n\n    .colab-df-buttons div {\n      margin-bottom: 4px;\n    }\n\n    [theme=dark] .colab-df-convert {\n      background-color: #3B4455;\n      fill: #D2E3FC;\n    }\n\n    [theme=dark] .colab-df-convert:hover {\n      background-color: #434B5C;\n      box-shadow: 0px 1px 3px 1px rgba(0, 0, 0, 0.15);\n      filter: drop-shadow(0px 1px 2px rgba(0, 0, 0, 0.3));\n      fill: #FFFFFF;\n    }\n  </style>\n\n    <script>\n      const buttonEl =\n        document.querySelector('#df-787967d7-b843-4926-9f61-2d9a637ba471 button.colab-df-convert');\n      buttonEl.style.display =\n        google.colab.kernel.accessAllowed ? 'block' : 'none';\n\n      async function convertToInteractive(key) {\n        const element = document.querySelector('#df-787967d7-b843-4926-9f61-2d9a637ba471');\n        const dataTable =\n          await google.colab.kernel.invokeFunction('convertToInteractive',\n                                                    [key], {});\n        if (!dataTable) return;\n\n        const docLinkHtml = 'Like what you see? Visit the ' +\n          '<a target=\"_blank\" href=https://colab.research.google.com/notebooks/data_table.ipynb>data table notebook</a>'\n          + ' to learn more about interactive tables.';\n        element.innerHTML = '';\n        dataTable['output_type'] = 'display_data';\n        await google.colab.output.renderOutput(dataTable, element);\n        const docLink = document.createElement('div');\n        docLink.innerHTML = docLinkHtml;\n        element.appendChild(docLink);\n      }\n    </script>\n  </div>\n\n\n  <div id=\"id_4eacf6c2-a72e-4935-8b7d-ed66255f765a\">\n    <style>\n      .colab-df-generate {\n        background-color: #E8F0FE;\n        border: none;\n        border-radius: 50%;\n        cursor: pointer;\n        display: none;\n        fill: #1967D2;\n        height: 32px;\n        padding: 0 0 0 0;\n        width: 32px;\n      }\n\n      .colab-df-generate:hover {\n        background-color: #E2EBFA;\n        box-shadow: 0px 1px 2px rgba(60, 64, 67, 0.3), 0px 1px 3px 1px rgba(60, 64, 67, 0.15);\n        fill: #174EA6;\n      }\n\n      [theme=dark] .colab-df-generate {\n        background-color: #3B4455;\n        fill: #D2E3FC;\n      }\n\n      [theme=dark] .colab-df-generate:hover {\n        background-color: #434B5C;\n        box-shadow: 0px 1px 3px 1px rgba(0, 0, 0, 0.15);\n        filter: drop-shadow(0px 1px 2px rgba(0, 0, 0, 0.3));\n        fill: #FFFFFF;\n      }\n    </style>\n    <button class=\"colab-df-generate\" onclick=\"generateWithVariable('data')\"\n            title=\"Generate code using this dataframe.\"\n            style=\"display:none;\">\n\n  <svg xmlns=\"http://www.w3.org/2000/svg\" height=\"24px\"viewBox=\"0 0 24 24\"\n       width=\"24px\">\n    <path d=\"M7,19H8.4L18.45,9,17,7.55,7,17.6ZM5,21V16.75L18.45,3.32a2,2,0,0,1,2.83,0l1.4,1.43a1.91,1.91,0,0,1,.58,1.4,1.91,1.91,0,0,1-.58,1.4L9.25,21ZM18.45,9,17,7.55Zm-12,3A5.31,5.31,0,0,0,4.9,8.1,5.31,5.31,0,0,0,1,6.5,5.31,5.31,0,0,0,4.9,4.9,5.31,5.31,0,0,0,6.5,1,5.31,5.31,0,0,0,8.1,4.9,5.31,5.31,0,0,0,12,6.5,5.46,5.46,0,0,0,6.5,12Z\"/>\n  </svg>\n    </button>\n    <script>\n      (() => {\n      const buttonEl =\n        document.querySelector('#id_4eacf6c2-a72e-4935-8b7d-ed66255f765a button.colab-df-generate');\n      buttonEl.style.display =\n        google.colab.kernel.accessAllowed ? 'block' : 'none';\n\n      buttonEl.onclick = () => {\n        google.colab.notebook.generateWithVariable('data');\n      }\n      })();\n    </script>\n  </div>\n\n    </div>\n  </div>\n",
+                    "application/vnd.google.colaboratory.intrinsic+json": {
+                      "type": "dataframe",
+                      "variable_name": "data",
+                      "summary": "{\n  \"name\": \"data\",\n  \"rows\": 2,\n  \"fields\": [\n    {\n      \"column\": \"tool\",\n      \"properties\": {\n        \"dtype\": \"string\",\n        \"num_unique_values\": 2,\n        \"samples\": [\n          \"saw\",\n          \"hammer\"\n        ],\n        \"semantic_type\": \"\",\n        \"description\": \"\"\n      }\n    },\n    {\n      \"column\": \"Avalibility\",\n      \"properties\": {\n        \"dtype\": \"string\",\n        \"num_unique_values\": 2,\n        \"samples\": [\n          \"4\",\n          \"0\"\n        ],\n        \"semantic_type\": \"\",\n        \"description\": \"\"\n      }\n    }\n  ]\n}"
+                    }
+                  },
+                  "metadata": {}
+                }
+              ]
+            }
+          },
+          "f4b21c20b35e4393846de128d2d6b235": {
+            "model_module": "@jupyter-widgets/base",
+            "model_name": "LayoutModel",
+            "model_module_version": "1.2.0",
+            "state": {
+              "_model_module": "@jupyter-widgets/base",
+              "_model_module_version": "1.2.0",
+              "_model_name": "LayoutModel",
+              "_view_count": null,
+              "_view_module": "@jupyter-widgets/base",
+              "_view_module_version": "1.2.0",
+              "_view_name": "LayoutView",
+              "align_content": null,
+              "align_items": null,
+              "align_self": null,
+              "border": null,
+              "bottom": null,
+              "display": null,
+              "flex": null,
+              "flex_flow": null,
+              "grid_area": null,
+              "grid_auto_columns": null,
+              "grid_auto_flow": null,
+              "grid_auto_rows": null,
+              "grid_column": null,
+              "grid_gap": null,
+              "grid_row": null,
+              "grid_template_areas": null,
+              "grid_template_columns": null,
+              "grid_template_rows": null,
+              "height": null,
+              "justify_content": null,
+              "justify_items": null,
+              "left": null,
+              "margin": null,
+              "max_height": null,
+              "max_width": null,
+              "min_height": null,
+              "min_width": null,
+              "object_fit": null,
+              "object_position": null,
+              "order": null,
+              "overflow": null,
+              "overflow_x": null,
+              "overflow_y": null,
+              "padding": null,
+              "right": null,
+              "top": null,
+              "visibility": null,
+              "width": null
             }
           }
         }
@@ -213,15 +297,6 @@
       "source": [
         "<a href=\"https://colab.research.google.com/github/Eloise-Bull/ToolsManagementSystem-Coursework/blob/main/ToolsManagementSystem-Coursework.git\" target=\"_parent\"><img src=\"https://colab.research.google.com/assets/colab-badge.svg\" alt=\"Open In Colab\"/></a>"
       ]
-    },
-    {
-      "cell_type": "markdown",
-      "source": [
-        "Building the GUI"
-      ],
-      "metadata": {
-        "id": "RMPXNyei-cEt"
-      }
     },
     {
       "cell_type": "code",
@@ -250,21 +325,21 @@
       "metadata": {
         "colab": {
           "base_uri": "https://localhost:8080/",
-          "height": 250,
+          "height": 0,
           "referenced_widgets": [
-            "f400631bdb874f1f9b74991037735ef2",
-            "fc1fa5863584476299b54bf8c8242aa9",
-            "012a5c0868f94aa1a1af44d69165203e",
-            "5dd7bfad42c7474f86a78ff15cdda86c",
-            "6ea236dee80945abba3bc67eee690e2c",
-            "5689742a41304f36b5a4bff7ebf801fa"
+            "3978ce0bb6c541d8b025ab6644d31700",
+            "2576300a29be4e0ca2aa7ba3c9808e48",
+            "85cbead6a6044c419c25d84daecc81b9",
+            "ee34469839e34798a38c172b8b742f1b",
+            "a4be8eff5b354ebc92867feedcc5adfb",
+            "9dc4777f8948406d86e2487b184c1e56"
           ]
         },
         "collapsed": true,
         "id": "zJ5Rlr2S40Z5",
-        "outputId": "70ca962c-7dbc-457b-b7d7-2792814c002e"
+        "outputId": "692fa606-c0e5-41f4-df35-48e3ce6015e3"
       },
-      "execution_count": 3,
+      "execution_count": 65,
       "outputs": [
         {
           "output_type": "display_data",
@@ -275,7 +350,7 @@
             "application/vnd.jupyter.widget-view+json": {
               "version_major": 2,
               "version_minor": 0,
-              "model_id": "f400631bdb874f1f9b74991037735ef2"
+              "model_id": "3978ce0bb6c541d8b025ab6644d31700"
             }
           },
           "metadata": {}
@@ -289,7 +364,7 @@
             "application/vnd.jupyter.widget-view+json": {
               "version_major": 2,
               "version_minor": 0,
-              "model_id": "5dd7bfad42c7474f86a78ff15cdda86c"
+              "model_id": "ee34469839e34798a38c172b8b742f1b"
             }
           },
           "metadata": {}
@@ -369,47 +444,23 @@
       ]
     },
     {
-      "cell_type": "markdown",
-      "source": [
-        "The backend"
-      ],
-      "metadata": {
-        "id": "naANPQls-iih"
-      }
-    },
-    {
       "cell_type": "code",
       "source": [
-        "#checking customer has a subscription\n",
-        "\n"
+        "#@title Import all files here\n",
+        "from google.colab import files\n",
+        "files.upload()"
       ],
       "metadata": {
-        "id": "lVR23RC7_LZ8"
-      },
-      "execution_count": null,
-      "outputs": []
-    },
-    {
-      "cell_type": "markdown",
-      "source": [
-        "# New section"
-      ],
-      "metadata": {
-        "id": "Agm1IJIPAJq7"
-      }
-    },
-    {
-      "cell_type": "code",
-      "execution_count": 5,
-      "metadata": {
-        "id": "pDGHfSQzFh72",
         "colab": {
           "base_uri": "https://localhost:8080/",
-          "height": 162
+          "height": 1000
         },
-        "outputId": "1f77539e-ed10-4ca0-86e9-9ea8d3beaf50",
-        "collapsed": true
+        "id": "6uIG6v-hHpYH",
+        "outputId": "9c30947a-c74a-411d-e9c3-304ed45c88c1",
+        "collapsed": true,
+        "cellView": "form"
       },
+      "execution_count": 63,
       "outputs": [
         {
           "output_type": "display_data",
@@ -419,9 +470,9 @@
             ],
             "text/html": [
               "\n",
-              "     <input type=\"file\" id=\"files-c6090b3a-9ffd-49dd-be70-a60f86f17dc9\" name=\"files[]\" multiple disabled\n",
+              "     <input type=\"file\" id=\"files-7422f155-c243-4a3a-88e4-5ad765e4711b\" name=\"files[]\" multiple disabled\n",
               "        style=\"border:none\" />\n",
-              "     <output id=\"result-c6090b3a-9ffd-49dd-be70-a60f86f17dc9\">\n",
+              "     <output id=\"result-7422f155-c243-4a3a-88e4-5ad765e4711b\">\n",
               "      Upload widget is only available when the cell has been executed in the\n",
               "      current browser session. Please rerun this cell to enable.\n",
               "      </output>\n",
@@ -609,59 +660,340 @@
           "output_type": "stream",
           "name": "stdout",
           "text": [
-            "Saving feedbackManager.pyc to feedbackManager (2).pyc\n",
-            "Saving subscriptionManager.pyc to subscriptionManager (2).pyc\n"
+            "Saving feedbackManager.pyc to feedbackManager.pyc\n",
+            "Saving menu.ipynb to menu.ipynb\n",
+            "Saving Subscription_Info.txt to Subscription_Info.txt\n",
+            "Saving subscriptionManager.pyc to subscriptionManager.pyc\n",
+            "Saving Tool_Feedback.txt to Tool_Feedback.txt\n",
+            "Saving Tool_Info.txt to Tool_Info.txt\n"
           ]
+        },
+        {
+          "output_type": "execute_result",
+          "data": {
+            "text/plain": [
+              "{'feedbackManager.pyc': b'\\xf3\\r\\r\\n\\x00\\x00\\x00\\x00\\xc1\\xa3\\xb3j\\x9f\\x02\\x00\\x00\\xe3\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x02\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\xf3\\x18\\x00\\x00\\x00\\x95\\x00S\\x04S\\x01\\x1a\\x00j\\x01r\\x00S\\x04S\\x02\\x1a\\x00j\\x01r\\x01g\\x03)\\x05\\xfa\\x10toolFeedback.txtc\\x01\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x08\\x00\\x00\\x00\\x03\\x00\\x00\\x00\\xf3\\x18\\x01\\x00\\x00\\x95\\x00/\\x00n\\x01[\\x01\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00U\\x00S\\x015\\x02\\x00\\x00\\x00\\x00\\x00\\x00\\x02\\x00n\\x02[\\x03\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00U\\x025\\x01\\x00\\x00\\x00\\x00\\x00\\x00 \\x00U\\x02\\x13\\x00HO\\x00\\x00n\\x03U\\x03R\\x05\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x005\\x00\\x00\\x00\\x00\\x00\\x00\\x00n\\x03U\\x03(\\x00\\x00\\x00\\x00\\x00\\x00\\x00d\\x02\\x00\\x00M\\x1c\\x00\\x00U\\x03R\\x07\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00S\\x02S\\x035\\x02\\x00\\x00\\x00\\x00\\x00\\x00u\\x03\\x00\\x00pEn\\x06U\\x01R\\t\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00U\\x04[\\x0b\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00U\\x055\\x01\\x00\\x00\\x00\\x00\\x00\\x00U\\x06S\\x04.\\x035\\x01\\x00\\x00\\x00\\x00\\x00\\x00 \\x00MQ\\x00\\x00\\x0b\\x00 \\x00S\\x00S\\x00S\\x005\\x02\\x00\\x00\\x00\\x00\\x00\\x00 \\x00U\\x01$\\x00!\\x00,\\x00(\\x00\\x00\\x00\\x00\\x00\\x00\\x00d\\x01\\x00\\x00f\\x02 \\x00\\x1f\\x00 \\x00 \\x00U\\x01$\\x00=\\x03\\x1f\\x00f\\x01)\\x05N\\xda\\x01r\\xda\\x01,\\xe9\\x02\\x00\\x00\\x00)\\x03\\xda\\x06ToolID\\xda\\x06Rating\\xda\\x08Comments)\\x06\\xda\\x04open\\xda\\x04next\\xda\\x05strip\\xda\\x05split\\xda\\x06append\\xda\\x03int)\\x07\\xda\\tfile_name\\xda\\rfeedback_list\\xda\\x04file\\xda\\x04line\\xda\\x07tool_id\\xda\\x06rating\\xda\\x08commentss\\x07\\x00\\x00\\x00       \\xda\\x12feedbackManager.py\\xda\\rload_feedbackr\\x18\\x00\\x00\\x00\\x01\\x00\\x00\\x00s\\x87\\x00\\x00\\x00\\x80\\x00\\xd8\\x14\\x16\\x80M\\xe4\\t\\r\\x88i\\x98\\x13\\xd4\\t\\x1d\\xa0\\x14\\xdc\\x08\\x0c\\x88T\\x8c\\n\\xe3\\x14\\x18\\x88D\\xd8\\x13\\x17\\x97:\\x91:\\x93<\\x88D\\xe7\\x0f\\x13\\x88t\\xd8,0\\xafJ\\xa9J\\xb0s\\xb8A\\xd3,>\\xd1\\x10)\\x90\\x07\\xa0\\x18\\xe0\\x10\\x1d\\xd7\\x10$\\xd1\\x10$\\xd8\\x1e%\\xdc\\x1e!\\xa0&\\x9bk\\xd8 (\\xf1\\x07\\x04&\\x12\\xf6\\x00\\x04\\x11\\x13\\xf1\\r\\x00\\x15\\x19\\xf7\\x07\\x00\\n\\x1e\\xf0\\x1e\\x00\\x0c\\x19\\xd0\\x04\\x18\\xf7\\x1f\\x00\\n\\x1e\\xd4\\t\\x1d\\xf0\\x1e\\x00\\x0c\\x19\\xd0\\x04\\x18\\xfas\\x10\\x00\\x00\\x00\\x8f&A:\\x03\\xb97A:\\x03\\xc1:\\nB\\t\\x07c\\x04\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\t\\x00\\x00\\x00\\x03\\x00\\x00\\x00\\xf3\\x84\\x00\\x00\\x00\\x95\\x00[\\x01\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00U\\x03S\\x015\\x02\\x00\\x00\\x00\\x00\\x00\\x00\\x02\\x00n\\x04U\\x04R\\x03\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00U\\x00\\x0e\\x00S\\x02U\\x01\\x0e\\x00S\\x02U\\x02\\x0e\\x00S\\x033\\x065\\x01\\x00\\x00\\x00\\x00\\x00\\x00 \\x00S\\x00S\\x00S\\x005\\x02\\x00\\x00\\x00\\x00\\x00\\x00 \\x00g\\x00!\\x00,\\x00(\\x00\\x00\\x00\\x00\\x00\\x00\\x00d\\x01\\x00\\x00f\\x02 \\x00\\x1f\\x00 \\x00 \\x00g\\x00=\\x03\\x1f\\x00f\\x01)\\x04N\\xda\\x01ar\\x05\\x00\\x00\\x00\\xda\\x01\\n)\\x02r\\n\\x00\\x00\\x00\\xda\\x05write)\\x05r\\x14\\x00\\x00\\x00r\\x15\\x00\\x00\\x00r\\x16\\x00\\x00\\x00r\\x10\\x00\\x00\\x00r\\x12\\x00\\x00\\x00s\\x05\\x00\\x00\\x00     r\\x17\\x00\\x00\\x00\\xda\\x0cadd_feedbackr\\x1d\\x00\\x00\\x00\\x16\\x00\\x00\\x00s9\\x00\\x00\\x00\\x80\\x00\\xdc\\t\\r\\x88i\\x98\\x13\\xd4\\t\\x1d\\xa0\\x14\\xd8\\x08\\x0c\\x8f\\n\\x89\\n\\x90g\\x90Y\\x98a\\xa0\\x06\\x98x\\xa0q\\xa8\\x18\\xa8\\n\\xb0\"\\xd0\\x135\\xd4\\x086\\xf7\\x03\\x00\\n\\x1e\\xd7\\t\\x1d\\xd6\\t\\x1d\\xfas\\x08\\x00\\x00\\x00\\x8d\\x1b1\\x03\\xb1\\n?\\x07N)\\x01r\\x02\\x00\\x00\\x00)\\x02r\\x18\\x00\\x00\\x00r\\x1d\\x00\\x00\\x00\\xa9\\x00\\xf3\\x00\\x00\\x00\\x00r\\x17\\x00\\x00\\x00\\xda\\x08<module>r \\x00\\x00\\x00\\x01\\x00\\x00\\x00s\\x0f\\x00\\x00\\x00\\xf0\\x03\\x01\\x01\\x01\\xf4\\x02\\x12\\x01\\x19\\xf5*\\x02\\x017r\\x1f\\x00\\x00\\x00',\n",
+              " 'menu.ipynb': b'{\\n  \"cells\": [\\n    {\\n      \"cell_type\": \"markdown\",\\n      \"id\": \"e70aba05\",\\n      \"metadata\": {\\n        \"id\": \"e70aba05\"\\n      },\\n      \"source\": [\\n        \"# Game Store Rental Management System\\\\n\",\\n        \"\\\\n\",\\n        \"## 25COA122 Coursework Information\\\\n\",\\n        \"\\\\n\",\\n        \"Notebook showing that **feedbackManager.pyc** and **subscriptionManager.pyc** work.\"\\n      ]\\n    },\\n    {\\n      \"cell_type\": \"code\",\\n      \"source\": [\\n        \"# Upload the pyc file.\\\\n\",\\n        \"from google.colab import files\\\\n\",\\n        \"uploaded = files.upload()\"\\n      ],\\n      \"metadata\": {\\n        \"colab\": {\\n          \"base_uri\": \"https://localhost:8080/\",\\n          \"height\": 106\\n        },\\n        \"id\": \"sYCyY9CTJ-JX\",\\n        \"outputId\": \"55cc4404-386e-4ab8-e818-cc372f693e2d\"\\n      },\\n      \"id\": \"sYCyY9CTJ-JX\",\\n      \"execution_count\": 1,\\n      \"outputs\": [\\n        {\\n          \"output_type\": \"display_data\",\\n          \"data\": {\\n            \"text/plain\": [\\n              \"<IPython.core.display.HTML object>\"\\n            ],\\n            \"text/html\": [\\n              \"\\\\n\",\\n              \"     <input type=\\\\\"file\\\\\" id=\\\\\"files-0766e5f1-623d-42c7-928d-96bdcd41cab2\\\\\" name=\\\\\"files[]\\\\\" multiple disabled\\\\n\",\\n              \"        style=\\\\\"border:none\\\\\" />\\\\n\",\\n              \"     <output id=\\\\\"result-0766e5f1-623d-42c7-928d-96bdcd41cab2\\\\\">\\\\n\",\\n              \"      Upload widget is only available when the cell has been executed in the\\\\n\",\\n              \"      current browser session. Please rerun this cell to enable.\\\\n\",\\n              \"      </output>\\\\n\",\\n              \"      <script>// Copyright 2017 Google LLC\\\\n\",\\n              \"//\\\\n\",\\n              \"// Licensed under the Apache License, Version 2.0 (the \\\\\"License\\\\\");\\\\n\",\\n              \"// you may not use this file except in compliance with the License.\\\\n\",\\n              \"// You may obtain a copy of the License at\\\\n\",\\n              \"//\\\\n\",\\n              \"//      http://www.apache.org/licenses/LICENSE-2.0\\\\n\",\\n              \"//\\\\n\",\\n              \"// Unless required by applicable law or agreed to in writing, software\\\\n\",\\n              \"// distributed under the License is distributed on an \\\\\"AS IS\\\\\" BASIS,\\\\n\",\\n              \"// WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.\\\\n\",\\n              \"// See the License for the specific language governing permissions and\\\\n\",\\n              \"// limitations under the License.\\\\n\",\\n              \"\\\\n\",\\n              \"/**\\\\n\",\\n              \" * @fileoverview Helpers for google.colab Python module.\\\\n\",\\n              \" */\\\\n\",\\n              \"(function(scope) {\\\\n\",\\n              \"function span(text, styleAttributes = {}) {\\\\n\",\\n              \"  const element = document.createElement(\\'span\\');\\\\n\",\\n              \"  element.textContent = text;\\\\n\",\\n              \"  for (const key of Object.keys(styleAttributes)) {\\\\n\",\\n              \"    element.style[key] = styleAttributes[key];\\\\n\",\\n              \"  }\\\\n\",\\n              \"  return element;\\\\n\",\\n              \"}\\\\n\",\\n              \"\\\\n\",\\n              \"// Max number of bytes which will be uploaded at a time.\\\\n\",\\n              \"const MAX_PAYLOAD_SIZE = 100 * 1024;\\\\n\",\\n              \"\\\\n\",\\n              \"function _uploadFiles(inputId, outputId) {\\\\n\",\\n              \"  const steps = uploadFilesStep(inputId, outputId);\\\\n\",\\n              \"  const outputElement = document.getElementById(outputId);\\\\n\",\\n              \"  // Cache steps on the outputElement to make it available for the next call\\\\n\",\\n              \"  // to uploadFilesContinue from Python.\\\\n\",\\n              \"  outputElement.steps = steps;\\\\n\",\\n              \"\\\\n\",\\n              \"  return _uploadFilesContinue(outputId);\\\\n\",\\n              \"}\\\\n\",\\n              \"\\\\n\",\\n              \"// This is roughly an async generator (not supported in the browser yet),\\\\n\",\\n              \"// where there are multiple asynchronous steps and the Python side is going\\\\n\",\\n              \"// to poll for completion of each step.\\\\n\",\\n              \"// This uses a Promise to block the python side on completion of each step,\\\\n\",\\n              \"// then passes the result of the previous step as the input to the next step.\\\\n\",\\n              \"function _uploadFilesContinue(outputId) {\\\\n\",\\n              \"  const outputElement = document.getElementById(outputId);\\\\n\",\\n              \"  const steps = outputElement.steps;\\\\n\",\\n              \"\\\\n\",\\n              \"  const next = steps.next(outputElement.lastPromiseValue);\\\\n\",\\n              \"  return Promise.resolve(next.value.promise).then((value) => {\\\\n\",\\n              \"    // Cache the last promise value to make it available to the next\\\\n\",\\n              \"    // step of the generator.\\\\n\",\\n              \"    outputElement.lastPromiseValue = value;\\\\n\",\\n              \"    return next.value.response;\\\\n\",\\n              \"  });\\\\n\",\\n              \"}\\\\n\",\\n              \"\\\\n\",\\n              \"/**\\\\n\",\\n              \" * Generator function which is called between each async step of the upload\\\\n\",\\n              \" * process.\\\\n\",\\n              \" * @param {string} inputId Element ID of the input file picker element.\\\\n\",\\n              \" * @param {string} outputId Element ID of the output display.\\\\n\",\\n              \" * @return {!Iterable<!Object>} Iterable of next steps.\\\\n\",\\n              \" */\\\\n\",\\n              \"function* uploadFilesStep(inputId, outputId) {\\\\n\",\\n              \"  const inputElement = document.getElementById(inputId);\\\\n\",\\n              \"  inputElement.disabled = false;\\\\n\",\\n              \"\\\\n\",\\n              \"  const outputElement = document.getElementById(outputId);\\\\n\",\\n              \"  outputElement.innerHTML = \\'\\';\\\\n\",\\n              \"\\\\n\",\\n              \"  const pickedPromise = new Promise((resolve) => {\\\\n\",\\n              \"    inputElement.addEventListener(\\'change\\', (e) => {\\\\n\",\\n              \"      resolve(e.target.files);\\\\n\",\\n              \"    });\\\\n\",\\n              \"  });\\\\n\",\\n              \"\\\\n\",\\n              \"  const cancel = document.createElement(\\'button\\');\\\\n\",\\n              \"  inputElement.parentElement.appendChild(cancel);\\\\n\",\\n              \"  cancel.textContent = \\'Cancel upload\\';\\\\n\",\\n              \"  const cancelPromise = new Promise((resolve) => {\\\\n\",\\n              \"    cancel.onclick = () => {\\\\n\",\\n              \"      resolve(null);\\\\n\",\\n              \"    };\\\\n\",\\n              \"  });\\\\n\",\\n              \"\\\\n\",\\n              \"  // Wait for the user to pick the files.\\\\n\",\\n              \"  const files = yield {\\\\n\",\\n              \"    promise: Promise.race([pickedPromise, cancelPromise]),\\\\n\",\\n              \"    response: {\\\\n\",\\n              \"      action: \\'starting\\',\\\\n\",\\n              \"    }\\\\n\",\\n              \"  };\\\\n\",\\n              \"\\\\n\",\\n              \"  cancel.remove();\\\\n\",\\n              \"\\\\n\",\\n              \"  // Disable the input element since further picks are not allowed.\\\\n\",\\n              \"  inputElement.disabled = true;\\\\n\",\\n              \"\\\\n\",\\n              \"  if (!files) {\\\\n\",\\n              \"    return {\\\\n\",\\n              \"      response: {\\\\n\",\\n              \"        action: \\'complete\\',\\\\n\",\\n              \"      }\\\\n\",\\n              \"    };\\\\n\",\\n              \"  }\\\\n\",\\n              \"\\\\n\",\\n              \"  for (const file of files) {\\\\n\",\\n              \"    const li = document.createElement(\\'li\\');\\\\n\",\\n              \"    li.append(span(file.name, {fontWeight: \\'bold\\'}));\\\\n\",\\n              \"    li.append(span(\\\\n\",\\n              \"        `(${file.type || \\'n/a\\'}) - ${file.size} bytes, ` +\\\\n\",\\n              \"        `last modified: ${\\\\n\",\\n              \"            file.lastModifiedDate ? file.lastModifiedDate.toLocaleDateString() :\\\\n\",\\n              \"                                    \\'n/a\\'} - `));\\\\n\",\\n              \"    const percent = span(\\'0% done\\');\\\\n\",\\n              \"    li.appendChild(percent);\\\\n\",\\n              \"\\\\n\",\\n              \"    outputElement.appendChild(li);\\\\n\",\\n              \"\\\\n\",\\n              \"    const fileDataPromise = new Promise((resolve) => {\\\\n\",\\n              \"      const reader = new FileReader();\\\\n\",\\n              \"      reader.onload = (e) => {\\\\n\",\\n              \"        resolve(e.target.result);\\\\n\",\\n              \"      };\\\\n\",\\n              \"      reader.readAsArrayBuffer(file);\\\\n\",\\n              \"    });\\\\n\",\\n              \"    // Wait for the data to be ready.\\\\n\",\\n              \"    let fileData = yield {\\\\n\",\\n              \"      promise: fileDataPromise,\\\\n\",\\n              \"      response: {\\\\n\",\\n              \"        action: \\'continue\\',\\\\n\",\\n              \"      }\\\\n\",\\n              \"    };\\\\n\",\\n              \"\\\\n\",\\n              \"    // Use a chunked sending to avoid message size limits. See b/62115660.\\\\n\",\\n              \"    let position = 0;\\\\n\",\\n              \"    do {\\\\n\",\\n              \"      const length = Math.min(fileData.byteLength - position, MAX_PAYLOAD_SIZE);\\\\n\",\\n              \"      const chunk = new Uint8Array(fileData, position, length);\\\\n\",\\n              \"      position += length;\\\\n\",\\n              \"\\\\n\",\\n              \"      const base64 = btoa(String.fromCharCode.apply(null, chunk));\\\\n\",\\n              \"      yield {\\\\n\",\\n              \"        response: {\\\\n\",\\n              \"          action: \\'append\\',\\\\n\",\\n              \"          file: file.name,\\\\n\",\\n              \"          data: base64,\\\\n\",\\n              \"        },\\\\n\",\\n              \"      };\\\\n\",\\n              \"\\\\n\",\\n              \"      let percentDone = fileData.byteLength === 0 ?\\\\n\",\\n              \"          100 :\\\\n\",\\n              \"          Math.round((position / fileData.byteLength) * 100);\\\\n\",\\n              \"      percent.textContent = `${percentDone}% done`;\\\\n\",\\n              \"\\\\n\",\\n              \"    } while (position < fileData.byteLength);\\\\n\",\\n              \"  }\\\\n\",\\n              \"\\\\n\",\\n              \"  // All done.\\\\n\",\\n              \"  yield {\\\\n\",\\n              \"    response: {\\\\n\",\\n              \"      action: \\'complete\\',\\\\n\",\\n              \"    }\\\\n\",\\n              \"  };\\\\n\",\\n              \"}\\\\n\",\\n              \"\\\\n\",\\n              \"scope.google = scope.google || {};\\\\n\",\\n              \"scope.google.colab = scope.google.colab || {};\\\\n\",\\n              \"scope.google.colab._files = {\\\\n\",\\n              \"  _uploadFiles,\\\\n\",\\n              \"  _uploadFilesContinue,\\\\n\",\\n              \"};\\\\n\",\\n              \"})(self);\\\\n\",\\n              \"</script> \"\\n            ]\\n          },\\n          \"metadata\": {}\\n        },\\n        {\\n          \"output_type\": \"stream\",\\n          \"name\": \"stdout\",\\n          \"text\": [\\n            \"Saving feedbackManager.pyc to feedbackManager (1).pyc\\\\n\",\\n            \"Saving subscriptionManager.pyc to subscriptionManager (1).pyc\\\\n\"\\n          ]\\n        }\\n      ]\\n    },\\n    {\\n      \"cell_type\": \"code\",\\n      \"source\": [\\n        \"import subscriptionManager as smSL\\\\n\",\\n        \"import feedbackManager as fmSL\\\\n\",\\n        \"\\\\n\",\\n        \"# Check Feedback Manager Works.\\\\n\",\\n        \"feedback_list = fmSL.load_feedback(\\\\\"Tool_Feedback.txt\\\\\")\\\\n\",\\n        \"print(feedback_list)  # Should print the list of feedback records.\\\\n\",\\n        \"fmSL.add_feedback(\\\\\"0003\\\\\", 4, \\\\\"Not bad\\\\\", \\\\\"Tool_Feedback.txt\\\\\")\\\\n\",\\n        \"\\\\n\",\\n        \"# Check Subscription Manager Works.\\\\n\",\\n        \"subscriptions = smSL.load_subscriptions()\\\\n\",\\n        \"print(smSL.check_subscription(\\\\\"lbro\\\\\", subscriptions))\\\\n\",\\n        \"# Should return True or False based on the current date.\\\\n\",\\n        \"print(smSL.get_rental_limit(\\\\\"Basic\\\\\"))  # Should return 2.\\\\n\",\\n        \"print(smSL.get_rental_limit(\\\\\"Premium\\\\\"))  # Should return 7.\"\\n      ],\\n      \"metadata\": {\\n        \"colab\": {\\n          \"base_uri\": \"https://localhost:8080/\"\\n        },\\n        \"id\": \"iMpga-8irrAW\",\\n        \"outputId\": \"77509d2f-d701-4125-fe36-9ca8e62fc5d5\"\\n      },\\n      \"id\": \"iMpga-8irrAW\",\\n      \"execution_count\": 9,\\n      \"outputs\": [\\n        {\\n          \"output_type\": \"stream\",\\n          \"name\": \"stdout\",\\n          \"text\": [\\n            \"[{\\'ToolID\\': \\'0001\\', \\'Rating\\': 4, \\'Comments\\': \\'amazing\\'}, {\\'ToolID\\': \\'0002\\', \\'Rating\\': 2, \\'Comments\\': \\'too loud\\'}, {\\'ToolID\\': \\'0003\\', \\'Rating\\': 5, \\'Comments\\': \\'Absolutely amazing!\\'}, {\\'ToolID\\': \\'0003\\', \\'Rating\\': 4, \\'Comments\\': \\'Not bad\\'}, {\\'ToolID\\': \\'0003\\', \\'Rating\\': 4, \\'Comments\\': \\'Not bad\\'}, {\\'ToolID\\': \\'0003\\', \\'Rating\\': 4, \\'Comments\\': \\'Not bad\\'}, {\\'ToolID\\': \\'0003\\', \\'Rating\\': 4, \\'Comments\\': \\'Not bad\\'}, {\\'ToolID\\': \\'0003\\', \\'Rating\\': 4, \\'Comments\\': \\'Not bad\\'}]\\\\n\",\\n            \"True\\\\n\",\\n            \"2\\\\n\",\\n            \"7\\\\n\"\\n          ]\\n        }\\n      ]\\n    },\\n    {\\n      \"cell_type\": \"code\",\\n      \"source\": [\\n        \"!python --version\\\\n\"\\n      ],\\n      \"metadata\": {\\n        \"colab\": {\\n          \"base_uri\": \"https://localhost:8080/\"\\n        },\\n        \"id\": \"IGnKgfMDLA01\",\\n        \"outputId\": \"ee4f0098-4e74-4d99-afc4-ed5cf27a63a8\"\\n      },\\n      \"id\": \"IGnKgfMDLA01\",\\n      \"execution_count\": null,\\n      \"outputs\": [\\n        {\\n          \"output_type\": \"stream\",\\n          \"name\": \"stdout\",\\n          \"text\": [\\n            \"Python 3.12.12\\\\n\"\\n          ]\\n        }\\n      ]\\n    }\\n  ],\\n  \"metadata\": {\\n    \"kernelspec\": {\\n      \"display_name\": \"Python 3 (ipykernel)\",\\n      \"language\": \"python\",\\n      \"name\": \"python3\"\\n    },\\n    \"language_info\": {\\n      \"codemirror_mode\": {\\n        \"name\": \"ipython\",\\n        \"version\": 3\\n      },\\n      \"file_extension\": \".py\",\\n      \"mimetype\": \"text/x-python\",\\n      \"name\": \"python\",\\n      \"nbconvert_exporter\": \"python\",\\n      \"pygments_lexer\": \"ipython3\",\\n      \"version\": \"3.10.15\"\\n    },\\n    \"colab\": {\\n      \"provenance\": []\\n    }\\n  },\\n  \"nbformat\": 4,\\n  \"nbformat_minor\": 5\\n}',\n",
+              " 'Subscription_Info.txt': b'CustomerID,SubscriptionType,StartDate,EndDate\\r\\nabcd,Basic,2025-11-15,2029-11-30\\r\\nirxb,Basic,2024-05-02,2028-05-17\\r\\njyqf,Basic,2025-07-24,2029-08-08\\r\\npgng,Basic,2023-02-08,2027-02-23\\r\\nefgh,Premium,2023-01-14,2027-04-23\\r\\nmfie,Premium,2024-05-07,2028-12-14\\r\\nfuhy,Premium,2025-10-02,2029-01-06\\r\\nlbro,Premium,2024-07-09,2028-07-24',\n",
+              " 'subscriptionManager.pyc': b'\\xf3\\r\\r\\n\\x00\\x00\\x00\\x001[\\xe8j\\xe7\\x0c\\x00\\x00\\xe3\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x06\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\xf3\\xac\\x00\\x00\\x00\\x95\\x00S\\x00r\\x00S\\x01S\\x02K\\x01r\\x01S\\x01S\\x03K\\x02J\\x02r\\x02 \\x00S\\x04r\\x03S\\x05r\\x04S\\rS\\x06\\x1a\\x00j\\x01r\\x05S\\x07\\x1a\\x00r\\x06S\\x08\\x1a\\x00r\\x07\\\\\\x08S\\t:X\\x00\\x00a3\\x00\\x00\\\\\\x05\"\\x005\\x00\\x00\\x00\\x00\\x00\\x00\\x00r\\t\\\\\\n\"\\x00\\\\\\x06\"\\x00S\\n\\\\\\t5\\x02\\x00\\x00\\x00\\x00\\x00\\x005\\x01\\x00\\x00\\x00\\x00\\x00\\x00 \\x00\\\\\\n\"\\x00\\\\\\x07\"\\x00S\\x0b5\\x01\\x00\\x00\\x00\\x00\\x00\\x005\\x01\\x00\\x00\\x00\\x00\\x00\\x00 \\x00\\\\\\n\"\\x00\\\\\\x07\"\\x00S\\x0c5\\x01\\x00\\x00\\x00\\x00\\x00\\x005\\x01\\x00\\x00\\x00\\x00\\x00\\x00 \\x00g\\x02g\\x02)\\x0ea\\xcc\\x02\\x00\\x00\\nsubscriptionManager.py\\n\\nThis module provides functionalities to manage customer subscriptions for a tool rental system.\\nIt includes functions to load subscription information from a text file, to check the status of a customer\\'s subscription,\\nand to get the rental limit based on the subscription type.\\n\\nFunctions:\\n    - load_subscriptions(file_name: str) -> dict\\n        Load subscription information from a text file into a dictionary.\\n        \\n    - check_subscription(customer_id: str, subscriptions: dict) -> bool\\n        Check if a customer\\'s subscription is active based on the current date.\\n\\n    - get_rental_limit(subscription_type: str) -> int\\n        Get the rental limit based on the subscription type.\\n\\xe9\\x00\\x00\\x00\\x00N)\\x01\\xda\\x08datetime\\xe9\\x02\\x00\\x00\\x00\\xe9\\x07\\x00\\x00\\x00c\\x01\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x08\\x00\\x00\\x00\\x03\\x00\\x00\\x00\\xf3\\x1a\\x01\\x00\\x00\\x95\\x000\\x00n\\x01[\\x01\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00U\\x00S\\x015\\x02\\x00\\x00\\x00\\x00\\x00\\x00\\x02\\x00n\\x02[\\x02\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00R\\x04\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\"\\x00U\\x025\\x01\\x00\\x00\\x00\\x00\\x00\\x00n\\x03[\\x07\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00U\\x035\\x01\\x00\\x00\\x00\\x00\\x00\\x00 \\x00U\\x03\\x13\\x00H:\\x00\\x00n\\x04U\\x04u\\x04\\x00\\x00pVpxU\\x06[\\x08\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00R\\n\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\"\\x00U\\x07S\\x025\\x02\\x00\\x00\\x00\\x00\\x00\\x00[\\x08\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00R\\n\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\"\\x00U\\x08S\\x025\\x02\\x00\\x00\\x00\\x00\\x00\\x00S\\x03.\\x03X\\x15\\'\\x00\\x00\\x00M<\\x00\\x00\\x0b\\x00 \\x00S\\x04S\\x04S\\x045\\x02\\x00\\x00\\x00\\x00\\x00\\x00 \\x00U\\x01$\\x00!\\x00,\\x00(\\x00\\x00\\x00\\x00\\x00\\x00\\x00d\\x01\\x00\\x00f\\x02 \\x00\\x1f\\x00 \\x00 \\x00U\\x01$\\x00=\\x03\\x1f\\x00f\\x01)\\x05a\\x13\\x01\\x00\\x00\\nLoad subscription information from a text file into a dictionary.\\n\\nParameters:\\n    file_name (str): The name of the text file containing subscription information.\\n    \\nReturns:\\n    dict: A dictionary containing customer IDs as keys and their subscription details as values.\\n\\xda\\x01rz\\x08%Y-%m-%d)\\x03\\xda\\x10SubscriptionType\\xda\\tStartDate\\xda\\x07EndDateN)\\x06\\xda\\x04open\\xda\\x03csv\\xda\\x06reader\\xda\\x04nextr\\x03\\x00\\x00\\x00\\xda\\x08strptime)\\t\\xda\\tfile_name\\xda\\rsubscriptions\\xda\\x04filer\\r\\x00\\x00\\x00\\xda\\x03row\\xda\\x0bcustomer_id\\xda\\x11subscription_type\\xda\\nstart_date\\xda\\x08end_dates\\t\\x00\\x00\\x00         \\xda\\x16subscriptionManager.py\\xda\\x12load_subscriptionsr\\x19\\x00\\x00\\x00\\x1a\\x00\\x00\\x00s\\x89\\x00\\x00\\x00\\x80\\x00\\xf0\\x14\\x00\\x15\\x17\\x80M\\xdc\\t\\r\\x88i\\x98\\x13\\xd4\\t\\x1d\\xa0\\x14\\xdc\\x11\\x14\\x97\\x1a\\x92\\x1a\\x98D\\xd3\\x11!\\x88\\x06\\xdc\\x08\\x0c\\x88V\\x8c\\x0c\\xdb\\x13\\x19\\x88C\\xd8CF\\xd1\\x0c@\\x88K\\xa8J\\xe0$5\\xdc\\x1d%\\xd7\\x1d.\\xd2\\x1d.\\xa8z\\xb8:\\xd3\\x1dF\\xdc\\x1b#\\xd7\\x1b,\\xd2\\x1b,\\xa8X\\xb0z\\xd3\\x1bB\\xf1\\x07\\x04*\\x0e\\x88M\\xd3\\x0c&\\xf1\\x05\\x00\\x14\\x1a\\xf7\\x07\\x00\\n\\x1e\\xf0\\x14\\x00\\x0c\\x19\\xd0\\x04\\x18\\xf7\\x15\\x00\\n\\x1e\\xd4\\t\\x1d\\xf0\\x14\\x00\\x0c\\x19\\xd0\\x04\\x18\\xfas\\x0c\\x00\\x00\\x00\\x8fA\"A;\\x03\\xc1;\\nB\\n\\x07c\\x02\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x03\\x00\\x00\\x00\\x03\\x00\\x00\\x00\\xf3|\\x00\\x00\\x00\\x95\\x00[\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00R\\x02\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\"\\x005\\x00\\x00\\x00\\x00\\x00\\x00\\x00n\\x02X\\x01;\\x00\\x00\\x00a\"\\x00\\x00X\\x10\\x05\\x00\\x00\\x00S\\x01\\x05\\x00\\x00\\x00n\\x03X\\x10\\x05\\x00\\x00\\x00S\\x02\\x05\\x00\\x00\\x00n\\x04X2s\\x02=\\x02:*\\x00\\x00=\\x01(\\x00\\x00\\x00\\x00\\x00\\x00\\x00a\\x05\\x00\\x00 \\x00U\\x04:*\\x00\\x00$\\x00s\\x02 \\x00$\\x00g\\x03)\\x04a\\x1e\\x01\\x00\\x00\\nCheck if a customer\\'s subscription is active based on the current date.\\n\\nParameters:\\n    customer_id (str): The ID of the customer.\\n    subscriptions (dict): A dictionary containing subscription information.\\n    \\nReturns:\\n    bool: True if the subscription is active, False otherwise.\\nr\\t\\x00\\x00\\x00r\\n\\x00\\x00\\x00F)\\x02r\\x03\\x00\\x00\\x00\\xda\\x03now)\\x05r\\x14\\x00\\x00\\x00r\\x11\\x00\\x00\\x00\\xda\\x0ccurrent_dater\\x16\\x00\\x00\\x00r\\x17\\x00\\x00\\x00s\\x05\\x00\\x00\\x00     r\\x18\\x00\\x00\\x00\\xda\\x12check_subscriptionr\\x1d\\x00\\x00\\x001\\x00\\x00\\x00sI\\x00\\x00\\x00\\x80\\x00\\xf4\\x16\\x00\\x14\\x1c\\x97<\\x92<\\x93>\\x80L\\xd8\\x07\\x12\\xd3\\x07#\\xd8\\x15\"\\xd1\\x15/\\xb0\\x0b\\xd1\\x15<\\x88\\n\\xd8\\x13 \\xd1\\x13-\\xa8i\\xd1\\x138\\x88\\x08\\xd8\\x0f\\x19\\xd7\\x0f5\\xd3\\x0f5\\xa8X\\xd1\\x0f5\\xd0\\x085\\xd1\\x0f5\\xd0\\x085\\xe0\\x0f\\x14\\xf3\\x00\\x00\\x00\\x00c\\x01\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x02\\x00\\x00\\x00\\x03\\x00\\x00\\x00\\xf34\\x00\\x00\\x00\\x95\\x00U\\x00S\\x01:X\\x00\\x00a\\x06\\x00\\x00[\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00$\\x00U\\x00S\\x02:X\\x00\\x00a\\x06\\x00\\x00[\\x02\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00$\\x00g\\x03)\\x04z\\xde\\nGet the rental limit based on the subscription type.\\n\\nParameters:\\n    subscription_type (str): The type of the subscription (\"Basic\" or \"Premium\").\\n    \\nReturns:\\n    int: The rental limit for the given subscription type.\\n\\xda\\x05Basic\\xda\\x07Premiumr\\x02\\x00\\x00\\x00)\\x02\\xda\\x0bBASIC_LIMIT\\xda\\rPREMIUM_LIMIT)\\x01r\\x15\\x00\\x00\\x00s\\x01\\x00\\x00\\x00 r\\x18\\x00\\x00\\x00\\xda\\x10get_rental_limitr$\\x00\\x00\\x00D\\x00\\x00\\x00s#\\x00\\x00\\x00\\x80\\x00\\xf0\\x14\\x00\\x08\\x19\\x98G\\xd3\\x07#\\xdc\\x0f\\x1a\\xd0\\x08\\x1a\\xd8\\t\\x1a\\x98i\\xd3\\t\\'\\xdc\\x0f\\x1c\\xd0\\x08\\x1c\\xe0\\x0f\\x10r\\x1e\\x00\\x00\\x00\\xda\\x08__main__\\xda\\x04coair \\x00\\x00\\x00r!\\x00\\x00\\x00)\\x01z\\x15Subscription_Info.txt)\\x0b\\xda\\x07__doc__r\\x0c\\x00\\x00\\x00r\\x03\\x00\\x00\\x00r\"\\x00\\x00\\x00r#\\x00\\x00\\x00r\\x19\\x00\\x00\\x00r\\x1d\\x00\\x00\\x00r$\\x00\\x00\\x00\\xda\\x08__name__r\\x11\\x00\\x00\\x00\\xda\\x05print\\xa9\\x00r\\x1e\\x00\\x00\\x00r\\x18\\x00\\x00\\x00\\xda\\x08<module>r+\\x00\\x00\\x00\\x01\\x00\\x00\\x00sp\\x00\\x00\\x00\\xf0\\x03\\x01\\x01\\x01\\xf1\\x02\\x10\\x01\\x04\\xf3$\\x00\\x01\\x0b\\xdd\\x00\\x1d\\xf0\\x06\\x00\\x0f\\x10\\x80\\x0b\\xd8\\x10\\x11\\x80\\r\\xf4\\x04\\x15\\x01\\x19\\xf2.\\x11\\x01\\x15\\xf2&\\x0f\\x01\\x11\\xf0$\\x00\\x04\\x0c\\x88z\\xd3\\x03\\x19\\xd9\\x14&\\xd3\\x14(\\x80M\\xd9\\x04\\t\\xd1\\n\\x1c\\x98V\\xa0]\\xd3\\n3\\xd4\\x044\\xd9\\x04\\t\\xd1\\n\\x1a\\x987\\xd3\\n#\\xd4\\x04$\\xd9\\x04\\t\\xd1\\n\\x1a\\x989\\xd3\\n%\\xd5\\x04&\\xf0\\t\\x00\\x04\\x1ar\\x1e\\x00\\x00\\x00',\n",
+              " 'Tool_Feedback.txt': b'ToolID,Rating,Comments\\r\\n0001,4,amazing\\n0002,2,too loud\\n0003,5,Absolutely amazing!\\n',\n",
+              " 'Tool_Info.txt': b'ID,Name,Size,PurchasePrice,PurchaseDate\\r\\n1,Toolbox,Small,20,2026-08-01\\n2,Bulldozer,Large,3000,2026-08-02\\n3,Stump Grinder,Medium,1000,2026-08-03 \\r\\n\\r\\n\\r\\n'}"
+            ]
+          },
+          "metadata": {},
+          "execution_count": 63
         }
-      ],
-      "source": [
-        "from google.colab import files\n",
-        "uploaded = files.upload()"
       ]
     },
     {
       "cell_type": "code",
       "source": [
+        "#@title Function - checks if subscription is active\n",
         "#loads the modules subManager and the feedbackManager\n",
         "import subscriptionManager as smEB\n",
         "import feedbackManager as fmEB\n",
         "dir(smEB)\n",
-        "dir(fmEB)\n"
+        "dir(fmEB)\n",
+        "\n",
+        "#checking customer has a subscription\n",
+        "\n",
+        "def checkIfSubscribed(CustomerId):\n",
+        "  # parameters are customer id which is saved as a 4 bit string\n",
+        "  # and subscriptions txt file\n",
+        "\n",
+        "  subscriptions = smEB.load_subscriptions(\"Subscription_Info.txt\")\n",
+        "\n",
+        "  hasSub = smEB.check_subscription(CustomerId,subscriptions)\n",
+        "  return hasSub"
+      ],
+      "metadata": {
+        "id": "lVR23RC7_LZ8"
+      },
+      "execution_count": 66,
+      "outputs": []
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "#@title Function - Gets customer subscription type\n",
+        "# gets file and searches for the id\n",
+        "# file format = id, type, start, end date\n",
+        "\n",
+        "def whatSubscription (CustomerID):\n",
+        "  with open (\"Subscription_Info.txt\", \"r\") as subFile:\n",
+        "    for line in subFile :\n",
+        "      arrayOfLine = line.strip().split(\",\")\n",
+        "      if arrayOfLine[0] == CustomerID:\n",
+        "        return arrayOfLine[1]\n",
+        "    return \"Customer not found\""
+      ],
+      "metadata": {
+        "id": "6y32qX08CRYC"
+      },
+      "execution_count": 93,
+      "outputs": []
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "#@title Customer Subscriptions {run : \"auto\"}\n",
+        "\n",
+        "CustomerID = \"abcd\" #@param {type:'string'}\n",
+        "print(\"Customer Id is\",CustomerID)\n",
+        "\n",
+        "#check they a customer first\n",
+        "checkIfSubscribed(CustomerID)\n",
+        "if customer:\n",
+        "  #use method that tells me what subscription type it is\n",
+        "  subscriptionType = whatSubscription(CustomerID)\n",
+        "  if subscriptionType == \"Customer not found\":\n",
+        "    print (\"Customer not found, please try again\")\n",
+        "  else:\n",
+        "    print(\"Subscription type is\",subscriptionType)\n",
+        "else:\n",
+        "  print(\"Customer not found, please try again\")\n",
+        "\n"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "ccWmp1dRKZFc",
+        "outputId": "5079b627-7b20-4f7a-f682-91ccf1dfc5fd"
+      },
+      "execution_count": 94,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "Customer Id is abcd\n",
+            "Subscription type is Basic\n"
+          ]
+        }
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "#@title Tool Sales {run : \"auto\"}\n",
+        "\n",
+        "Graph = 'Yearly sales' #@param ['Monthly sales','Yearly sales']\n",
+        "\n",
+        "#CHANGE ADD ACTUAL DATA IN\n",
+        "if Graph == \"Monthly sales\":\n",
+        "  time = \"Month\";\n",
+        "  month = [1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31]\n",
+        "  sales = [1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,28,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31]\n",
+        "else:\n",
+        "  time = \"Year\"\n",
+        "  month = ['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec']\n",
+        "  sales = [ 8,2,5,6,1,10,9,8,5,4,3,7]\n",
+        "\n",
+        "\n",
+        "\n",
+        "import matplotlib.pyplot as plt\n",
+        "plt.plot(month, sales)\n",
+        "plt.title (Graph)\n",
+        "plt.xlabel(time)\n",
+        "plt.ylabel(\"Sales\")\n",
+        "plt.show()"
       ],
       "metadata": {
         "colab": {
           "base_uri": "https://localhost:8080/",
-          "height": 453
+          "height": 472
         },
-        "id": "6uIG6v-hHpYH",
-        "outputId": "c1a46d11-d92d-4fa1-cde7-b511392ff7c4",
-        "collapsed": true
+        "cellView": "form",
+        "id": "ikc5gfshAg3p",
+        "outputId": "9caa804e-d6ba-41df-cfb3-813746149bec"
       },
-      "execution_count": null,
+      "execution_count": 40,
       "outputs": [
         {
-          "output_type": "error",
-          "ename": "ModuleNotFoundError",
-          "evalue": "No module named 'subscriptionManager'",
-          "traceback": [
-            "\u001b[0;31m---------------------------------------------------------------------------\u001b[0m",
-            "\u001b[0;31mModuleNotFoundError\u001b[0m                       Traceback (most recent call last)",
-            "\u001b[0;32m/tmp/ipykernel_917/3193306310.py\u001b[0m in \u001b[0;36m<cell line: 0>\u001b[0;34m()\u001b[0m\n\u001b[1;32m      1\u001b[0m \u001b[0;31m#loads the modules subManager and the feedbackManager\u001b[0m\u001b[0;34m\u001b[0m\u001b[0;34m\u001b[0m\u001b[0m\n\u001b[0;32m----> 2\u001b[0;31m \u001b[0;32mimport\u001b[0m \u001b[0msubscriptionManager\u001b[0m \u001b[0;32mas\u001b[0m \u001b[0msmEB\u001b[0m\u001b[0;34m\u001b[0m\u001b[0;34m\u001b[0m\u001b[0m\n\u001b[0m\u001b[1;32m      3\u001b[0m \u001b[0;32mimport\u001b[0m \u001b[0mfeedbackManager\u001b[0m \u001b[0;32mas\u001b[0m \u001b[0mfmEB\u001b[0m\u001b[0;34m\u001b[0m\u001b[0;34m\u001b[0m\u001b[0m\n\u001b[1;32m      4\u001b[0m \u001b[0mdir\u001b[0m\u001b[0;34m(\u001b[0m\u001b[0msmEB\u001b[0m\u001b[0;34m)\u001b[0m\u001b[0;34m\u001b[0m\u001b[0;34m\u001b[0m\u001b[0m\n\u001b[1;32m      5\u001b[0m \u001b[0mdir\u001b[0m\u001b[0;34m(\u001b[0m\u001b[0mfmEB\u001b[0m\u001b[0;34m)\u001b[0m\u001b[0;34m\u001b[0m\u001b[0;34m\u001b[0m\u001b[0m\n",
-            "\u001b[0;31mModuleNotFoundError\u001b[0m: No module named 'subscriptionManager'",
-            "",
-            "\u001b[0;31m---------------------------------------------------------------------------\u001b[0;32m\nNOTE: If your import is failing due to a missing package, you can\nmanually install dependencies using either !pip or !apt.\n\nTo view examples of installing some common dependencies, click the\n\"Open Examples\" button below.\n\u001b[0;31m---------------------------------------------------------------------------\u001b[0m\n"
-          ],
-          "errorDetails": {
-            "actions": [
-              {
-                "action": "open_url",
-                "actionText": "Open Examples",
-                "url": "/notebooks/snippets/importing_libraries.ipynb"
-              }
-            ]
-          }
+          "output_type": "display_data",
+          "data": {
+            "text/plain": [
+              "<Figure size 640x480 with 1 Axes>"
+            ],
+            "image/png": "iVBORw0KGgoAAAANSUhEUgAAAjIAAAHHCAYAAACle7JuAAAAOnRFWHRTb2Z0d2FyZQBNYXRwbG90bGliIHZlcnNpb24zLjEwLjAsIGh0dHBzOi8vbWF0cGxvdGxpYi5vcmcvlHJYcgAAAAlwSFlzAAAPYQAAD2EBqD+naQAAb29JREFUeJzt3Xd0VOXWBvDnTE9PSG+E3gkk0gIiIiCicOkooiBYALFhuYJXRUHlqtfPci00AQsIUgUUvBYQlF4SeuiQHtLrJJmZ8/2RzJAIgZSZOXNmnt9asxbJtM2k7Xnf/e4tiKIogoiIiEiGFFIHQERERNRQTGSIiIhItpjIEBERkWwxkSEiIiLZYiJDREREssVEhoiIiGSLiQwRERHJFhMZIiIiki0mMkRERCRbTGSIyGHs2LEDgiBgx44dUodynUceeQTNmjWTOgwi+hsmMkQubsiQIfDz80NGRsZ11+Xn5yM0NBQ9e/aEyWSSIDoioptjIkPk4j7//HOUl5dj5syZ1133yiuvICsrC4sWLYJCwV8XROR4+JuJyMU1b94cc+bMwXfffYf//e9/ls8fOHAACxYswPPPP48uXbrYNAa9Xs8VHyJqECYyRITnn38e0dHRePLJJ6HX62E0GjFt2jRERUVhzpw5OH36NMaMGYMmTZpAp9OhW7du2LRpU43HyMnJwYsvvojOnTvD09MT3t7eGDJkCBISEmrczlwHs2rVKrz66qsIDw+Hu7s7CgoKrotrzpw5UKvVuHr16nXXPfHEE/D19YVer6/1/5Weno7JkycjIiICWq0WoaGhGD58OC5dumS5zQ8//ID77rsPYWFh0Gq1aNmyJebNmwej0XjL181kMuGjjz5Cx44dodPpEBwcjKlTpyI3N7fG7Q4ePIjBgwcjICAAbm5uaN68OaZMmXLLxyeiW1NJHQARSU+lUmHRokXo3bs35s2bh6CgIBw+fBjbtm3DxYsX0adPH4SHh2PWrFnw8PDA999/jxEjRmDdunUYOXIkAODChQvYuHEjxo4di+bNmyMjIwMLFy5Ev379cPLkSYSFhdV4znnz5kGj0eDFF19EWVkZNBrNdXE9/PDDmDt3LlavXo2nnnrK8vny8nKsXbsWo0ePhk6nq/X/NXr0aJw4cQJPP/00mjVrhszMTPzyyy+4cuWKpXB3+fLl8PT0xPPPPw9PT0/8/vvveP3111FQUID333//pq/b1KlTsXz5ckyePBnPPPMMLl68iE8//RRHjhzBX3/9BbVajczMTNx9990IDAzErFmz4Ovri0uXLmH9+vV1/fIQ0c2IRERVnnrqKVGtVouenp7i+PHjRVEUxQEDBoidO3cW9Xq95XYmk0ns3bu32Lp1a8vn9Hq9aDQaazzexYsXRa1WK86dO9fyue3bt4sAxBYtWoglJSU1bm++bvv27ZbPxcXFiT179qxxu/Xr1193u7/Lzc0VAYjvv//+Tf/Pf49BFEVx6tSporu7e43/86RJk8SoqCjLx7t27RIBiCtWrKhx323bttX4/IYNG0QA4oEDB24aBxE1DLeWiMji7bffhr+/PxQKBT788EPk5OTg999/x7hx41BYWIisrCxkZWUhOzsbgwcPxtmzZ5GSkgIA0Gq1loJgo9GI7OxseHp6om3btjh8+PB1zzVp0iS4ubndMqaJEydi3759OH/+vOVzK1asQGRkJPr161fr/dzc3KDRaLBjx47rtnr+fjsz8/+xb9++KCkpwenTp2u935o1a+Dj44NBgwZZXpesrCzcdttt8PT0xPbt2wEAvr6+AIAtW7agoqLilv9fIqofJjJEZOHt7Y22bdsiMjISwcHBOHfuHERRxGuvvYbAwMAalzlz5gAAMjMzAVTWi3z44Ydo3bo1tFotAgICEBgYiKNHjyI/P/+652revHmdYrr//vuh1WqxYsUKAJVHwrds2YIJEyZAEIRa76fVavHuu+9i69atCA4Oxh133IH33nsP6enpNW534sQJjBw5Ej4+PvD29kZgYCAeeughy3PV5uzZs8jPz0dQUNB1r01RUZHldenXrx9Gjx6NN998EwEBARg+fDiWLVuGsrKyOv3/iejmWCNDRLUynyR68cUXMXjw4BveplWrVgCAd955B6+99hqmTJmCefPmoUmTJlAoFHjuuedueCKpLqsxAODn54ehQ4dixYoVeP3117F27VqUlZVZko2bee655zBs2DBs3LgRP//8M1577TXMnz8fv//+O2JiYpCXl4d+/frB29sbc+fORcuWLaHT6XD48GG8/PLLNz1JZTKZEBQUZEmw/i4wMBAAIAgC1q5di71792Lz5s34+eefMWXKFHzwwQfYu3cvPD096/Q6ENGNMZEholq1aNECAKBWqzFw4MCb3nbt2rXo378/vvzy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kWwxkXFBgiBg48aNUodBJBv8mSFyXExkavHII49gxIgRUodRq0ceeQSCIFx3OXfunNShAbgW37Rp0667bsaMGRAEAY888oj9A7uBPXv2QKlU4r777pM6FAs5vX5mjv4zU52jxuqI34vVXb16FdOnT0fTpk2h1WoREhKCwYMH46+//pI6tOskJSVhypQpCAsLg0ajQVRUFJ599llkZ2fX6f47duyAIAjIy8uzalzmn+1///vfNT6/ceNGq3afb4zqf1/UajWCg4MxaNAgLF26FCaTSerwrsNERsbuuecepKWl1bg0b95c6rAsIiMjsWrVKpSWllo+p9frsXLlSjRt2rRRj11RUdHY8Cy+/PJLPP3009i5cydSU1Mb9VhGo9FqP+i2fP3IMVnze9EWRo8ejSNHjuCrr77CmTNnsGnTJtx55511Tg7s5cKFC+jWrRvOnj2L7777DufOncOCBQvw22+/IS4uDjk5OZLGp9Pp8O677yI3N1fSOG7G/Pfl0qVL2Lp1K/r3749nn30WQ4cOhcFgkDq8GpjI1MG2bdtw++23w9fXF/7+/hg6dCjOnz9vuf7SpUsQBAHr169H//794e7uji5dumDPnj02jcv8jqj6RalU4ocffkBsbCx0Oh1atGiBN99887pvvLS0NAwZMgRubm5o0aIF1q5da/X4YmNjERkZifXr11s+t379ejRt2hQxMTGWz9X19V29ejX69esHnU6HFStWWCXGoqIirF69GtOnT8d9992H5cuXW64zvyP78ccfER0dDZ1Oh169euH48eOW2yxfvhy+vr7YtGkTOnToAK1WiytXrlglNmu9fnfddReeeuqpGo999epVaDQa/Pbbb1aJ9e+aNWuGjz76qMbnunbtijfeeMPysSAIWLJkCUaOHAl3d3e0bt0amzZtskk8N1OXWO3hZt+L5u+z6m70Dv6tt95CUFAQvLy88Nhjj2HWrFno2rWrVeLLy8vDrl278O6776J///6IiopCjx49MHv2bPzjH/+w3Oaxxx5DYGAgvL29cddddyEhIcHyGG+88Qa6du2KhQsXIjIyEu7u7hg3bhzy8/OtEqPZjBkzoNFo8L///Q/9+vVD06ZNMWTIEPz6669ISUnBv/71LwBAWVkZXn75ZURGRkKr1aJVq1b48ssvcenSJfTv3x8A4OfnZ/UV0IEDByIkJATz58+v9Tbr1q1Dx44dodVq0axZM3zwwQeW61555RX07Nnzuvt06dIFc+fOtUqM5r8v4eHhiI2NxSuvvIIffvgBW7dutXxv3urrDQCbN29G9+7dodPpEBAQgJEjR1olvuqYyNRBcXExnn/+eRw8eBC//fYbFAoFRo4ced0773/961948cUXER8fjzZt2mD8+PF2z1x37dqFiRMn4tlnn8XJkyexcOFCLF++HG+//XaN27322msYPXo0EhISMGHCBDzwwAM4deqU1eOZMmUKli1bZvl46dKlmDx5co3b1PX1nTVrFp599lmcOnUKgwcPtkp833//Pdq1a4e2bdvioYcewtKlS68bGf/SSy/hgw8+wIEDBxAYGIhhw4bVWBEqKSnBu+++iyVLluDEiRMICgqySmyAdV6/xx57DCtXrkRZWZnlPt9++y3Cw8Nx1113WS3WhnjzzTcxbtw4HD16FPfeey8mTJgg+btlqdTle/FmVqxYgbfffhvvvvsuDh06hKZNm+KLL76wWnyenp7w9PTExo0ba3wvVTd27FhkZmZi69atOHToEGJjYzFgwIAaX9Nz587h+++/x+bNm7Ft2zYcOXIETz75pNXizMnJwc8//4wnn3wSbm5uNa4LCQnBhAkTsHr1aoiiiIkTJ+K7777DJ598glOnTmHhwoXw9PREZGQk1q1bBwBITExEWloaPv74Y6vFqFQq8c477+C///0vkpOTr7v+0KFDGDduHB544AEcO3YMb7zxBl577TVLAjFhwgTs37+/xhuWEydO4OjRo3jwwQetFuff3XXXXejSpYvlzdWtvt4//vgjRo4ciXvvvRdHjhzBb7/9hh49elg/MJFuaNKkSeLw4cNveN3Vq1dFAOKxY8dEURTFixcvigDEJUuWWG5z4sQJEYB46tQpm8WnVCpFDw8Py2XMmDHigAEDxHfeeafGbb/55hsxNDTU8jEAcdq0aTVu07NnT3H69OlWjW/48OFiZmamqNVqxUuXLomXLl0SdTqdePXqVXH48OHipEmTbnjf2l7fjz76yGrxmfXu3dvyuBUVFWJAQIC4fft2URRFcfv27SIAcdWqVZbbZ2dni25ubuLq1atFURTFZcuWiQDE+Ph4q8ZlzdevtLRU9PPzs8QsiqIYHR0tvvHGGzaJWRRFMSoqSvzwww9rXN+lSxdxzpw5lo8BiK+++qrl46Ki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\n"
+          },
+          "metadata": {}
         }
       ]
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "#@title menu\n",
+        "\"\"\"\n",
+        "The main cell that provides the required menu options to the store manager.\n",
+        "The menu should be based on the Graphical User Interface (GUI).\n",
+        "You are only allowed to use IPyWidgets to build the GUI components.\n",
+        "The GUI must use only one window and be easy to use.\n",
+        "\"\"\""
+      ],
+      "metadata": {
+        "id": "eOfpXGJbMpLJ"
+      },
+      "execution_count": null,
+      "outputs": []
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "#@title toolSearch {run : \"auto\"}\n",
+        "\"\"\"\n",
+        "A Python cell containing functions that allow the store manager to input search\n",
+        "terms as strings and return the output as described in the previous section.\n",
+        "~ name, size, purchase price, purchase date, and a unique ID number to distinguish different copies of the same tool\n",
+        "\"\"\"\n",
+        "\n",
+        "Tool = '' #@param {type:'string'}\n",
+        "\n",
+        "import pandas as pd\n",
+        "import ipywidgets as widgets\n",
+        "from IPython.display import display\n",
+        "\n",
+        "data = pd.DataFrame({\n",
+        "    \"tool\" : [\"hammer\",\"saw\"],\n",
+        "    \"Avalibility\": [\"0\", \"4\"]\n",
+        "})\n",
+        "\n",
+        "table = widgets.Output()\n",
+        "\n",
+        "with table:\n",
+        "  display(data)\n",
+        "display(table)\n",
+        "\n",
+        "#search through arrays of tools and get lise of specific tools stuff and print\n",
+        "count = 2\n",
+        "ids = ['123','456']\n",
+        "print(Tool,\"is avalible and has\", count,\" in storage with ids:\", ids)\n"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/",
+          "height": 129,
+          "referenced_widgets": [
+            "a4d949e2e629489c9c60174923bd4b74",
+            "f4b21c20b35e4393846de128d2d6b235"
+          ]
+        },
+        "cellView": "form",
+        "id": "lumdQtO8Mt3G",
+        "outputId": "4ff75369-9252-4912-aa49-dca3017c2796"
+      },
+      "execution_count": 41,
+      "outputs": [
+        {
+          "output_type": "display_data",
+          "data": {
+            "text/plain": [
+              "Output()"
+            ],
+            "application/vnd.jupyter.widget-view+json": {
+              "version_major": 2,
+              "version_minor": 0,
+              "model_id": "a4d949e2e629489c9c60174923bd4b74"
+            }
+          },
+          "metadata": {}
+        },
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            " is avalible and has 2  in storage with ids: ['123', '456']\n"
+          ]
+        }
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "#@title toolRent\n",
+        "\"\"\"\n",
+        "A Python cell containing functions that prompt the store manager for the\n",
+        "customer's ID and the ID of the tool(s) they wish to rent.\n",
+        "\"\"\"\n",
+        "\n",
+        "CustomerID = 0 #@param {type:'integer'}\n",
+        "print(\"Customer Id:\",CustomerID)\n",
+        "\n",
+        "Tool_Id = 0 #@param {type:'integer'}\n",
+        "print(\"Tool Id:\",Tool_Id)\n",
+        "\n",
+        "#update the tool database to be not avalible and rented by this customer\n"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "IcM4MPXMMwgG",
+        "outputId": "06ad803a-612c-47b0-d554-38fd572e7d4a"
+      },
+      "execution_count": 39,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "Customer Id: 0\n",
+            "Tool Id: 0\n"
+          ]
+        }
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "#@title toolReturn\n",
+        "\"\"\"\n",
+        "A Python cell containing functions that prompt the store manager for the ID of\n",
+        "the tool(s) they wish to return. It should provide either an appropriate error message or a\n",
+        "confirmation message.\n",
+        "\"\"\"\n",
+        "\n",
+        "Tool_Id = 0 #@param {type:'integer'}\n",
+        "print(\"Tool Id:\",Tool_Id)\n",
+        "\n"
+      ],
+      "metadata": {
+        "id": "oBWZyPhjM6cN"
+      },
+      "execution_count": null,
+      "outputs": []
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "#@title toolSelect\n",
+        "\"\"\"\n",
+        "A Python cell containing functions used to list recommended tools for a given\n",
+        "task. Use the Matplotlib module for visualisation. You should define the selection criteria.\n",
+        "\"\"\""
+      ],
+      "metadata": {
+        "id": "-Luc4CsJM9Ua"
+      },
+      "execution_count": null,
+      "outputs": []
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "#@title DIYBooking\n",
+        "\"\"\"\n",
+        "A Python cell for booking DIY sessions.\n",
+        "\"\"\"\n",
+        "\n"
+      ],
+      "metadata": {
+        "id": "YNN40yEfM_9g"
+      },
+      "execution_count": null,
+      "outputs": []
     }
   ]
 }
